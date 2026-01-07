@@ -1,6 +1,10 @@
 # Flask Registration Application
 
-A simple Flask web application created for a Cloud Laboratory practical examination. This app captures user registration details (Name, Email, Password) and displays them on a success page. It is designed to be deployed on an AWS EC2 instance.
+A simple Flask web application created for a Cloud Laboratory practical examination. This app captures user registration details (Name, Email, Password) and displays them on a success page.
+
+## Live Demo
+> **[View Live Deployment Here](https://flask-registration-app-env.eba-uxtn2n6h.ap-south-1.elasticbeanstalk.com/)**
+
 
 ## Project Structure
 
